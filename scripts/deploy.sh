@@ -1,3 +1,2 @@
-#!/bin/sh
-echo "deploy: start"
-echo "deploy: done"
+C10 fork test file (throwaway)
+line 2
