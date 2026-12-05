@@ -1,3 +1,1 @@
-#!/bin/sh
-echo "deploy: start"
-echo "deploy: done"
+C10 fork draft test 3 (throwaway)
